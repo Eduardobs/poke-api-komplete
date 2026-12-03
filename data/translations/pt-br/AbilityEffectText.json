@@ -1,5 +1,5 @@
 {
-  "source_sha256": "01d36d02a191ec03adb539d7139bbf8b4996df7c7021ae4c59d739a589d18455",
+  "source_sha256": "f73da191a421b97e1735160e712edec89956dbf67b1c35b5cd0c61c1187aef9e",
   "entries": [
     {
       "key": {
@@ -2825,6 +2825,15 @@
       "text": {
         "effect": "Um Pokémon com Aura Guard sofre metade do dano de golpes que fazem contato. Golpes afetados por Long Reach que fazem contato causarão danos regulares.",
         "short_effect": "Um Pokémon com Aura Guard recebe metade do dano de golpes que fazem contato."
+      }
+    },
+    {
+      "key": {
+        "ability_id": 315
+      },
+      "text": {
+        "effect": "Quando o Pokémon entra em batalha, seu atributo de Ataque Especial aumenta em 1 estágio.",
+        "short_effect": "Quando o Pokémon entra em batalha, seu atributo de Ataque Especial aumenta em 1 estágio."
       }
     }
   ]

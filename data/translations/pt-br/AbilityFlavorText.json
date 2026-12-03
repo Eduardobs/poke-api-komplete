@@ -1,5 +1,5 @@
 {
-  "source_sha256": "ae599e9a65bb2ec3c9ab606a98b21bc56fa7deae71492592dfb56a56b427503b",
+  "source_sha256": "302d09c2d243aa80fa8cb2d3101dc9f6acea0c8bb3c367278dbde8809ab629b8",
   "entries": [
     {
       "key": {
@@ -23421,6 +23421,15 @@
     },
     {
       "key": {
+        "ability_id": 214,
+        "version_group_id": 26
+      },
+      "text": {
+        "flavor_text": "Quando o Pokémon usa Surf ou Dive, ele retorna com presas. Quando sofre dano, ele cospe a presa para atacar."
+      }
+    },
+    {
+      "key": {
         "ability_id": 215,
         "version_group_id": 17
       },
@@ -25374,6 +25383,15 @@
     },
     {
       "key": {
+        "ability_id": 266,
+        "version_group_id": 25
+      },
+      "text": {
+        "flavor_text": "Esta habilidade combina os efeitos da habilidade Unnerve de Calyrex e da habilidade Chilling Neigh de Glastrier."
+      }
+    },
+    {
+      "key": {
         "ability_id": 267,
         "version_group_id": 20
       },
@@ -25901,6 +25919,15 @@
       },
       "text": {
         "flavor_text": "Um Pokémon com Aura Guard sofre metade do dano de golpes que fazem contato. Golpes afetados por Long Reach que fazem contato causarão danos regulares."
+      }
+    },
+    {
+      "key": {
+        "ability_id": 315,
+        "version_group_id": 32
+      },
+      "text": {
+        "flavor_text": "Quando o Pokémon entra em batalha, seu atributo de Ataque Especial aumenta em 1 estágio."
       }
     }
   ]
