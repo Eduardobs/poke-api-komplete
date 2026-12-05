@@ -1,13 +1,13 @@
 {
   "repository": "https://github.com/PokeAPI/pokeapi",
-  "commit": "a0bad27a1c9d97667a3e7f863f55a6a557b1d6cb",
+  "commit": "5787c890a4d0650e4c624bf1d17e5e7286b4500c",
   "cries_commit": "7ba07038103b3482973fa781e25c09debbaaedd8",
   "sprites_manifest_sha256": "0096a1463129318d3a2635f73ea4710637dbed587d518cd5d689c4a083aaee2b",
   "branch": "master",
-  "last_synced_at": "2026-12-03T12:43:37+00:00",
+  "last_synced_at": "2026-12-05T05:38:48+00:00",
   "last_synced_at_source": "source_sync",
-  "last_checked_at": "2026-12-03T12:43:25+00:00",
-  "last_checked_commit": "a0bad27a1c9d97667a3e7f863f55a6a557b1d6cb",
-  "last_validated_commit": "a0bad27a1c9d97667a3e7f863f55a6a557b1d6cb",
-  "last_validated_at": "2026-12-03T13:02:58+00:00"
+  "last_checked_at": "2026-12-05T05:38:57+00:00",
+  "last_checked_commit": "5787c890a4d0650e4c624bf1d17e5e7286b4500c",
+  "last_validated_commit": "5787c890a4d0650e4c624bf1d17e5e7286b4500c",
+  "last_validated_at": "2026-12-05T05:53:43+00:00"
 }
